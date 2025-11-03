@@ -42,42 +42,12 @@ An interactive visualizer for graph search algorithms (BFS, DFS) used for teachi
 **Observability & Testing:** **Prometheus**, **Grafana**, **JUnit**, **Mockito**, **TDD**  
 **Other:** Microservices, API design, performance tuning, concurrency, multithreading
 
----
-
-## 🚀 Quick start — how to run (examples)
-
-> These are quick guides — check each repo README for full instructions.
-
-**MatchWithAI (local with Docker)**
-```bash
-# from project root
-docker-compose up --build
-# or run backend (Spring Boot) and frontend (npm/yarn) separately
-```
-
-**patient-management-microservices**
-```bash
-# start DB(s)
-docker-compose up -d mysql
-# build & run microservices
-mvn clean package
-java -jar patient-service/target/patient-service.jar
-```
-
-**findPath-Visualisor**
-```bash
-cd findPath-Visualisor
-npm install
-npm start
-# open http://localhost:3000
-```
 
 ---
 
 ## ✅ Achievements & Highlights
 - **Champion Award (H1 2025)** — Dassault Systèmes — for technical impact on Data Migration Platform.  
-- Solved **300+ DSA problems** (LeetCode / GeeksforGeeks) — strong algorithm & complexity analysis skills.  
-- Built and optimized a custom **Data Migration Tool (DTK)** with **97%+ accuracy** in real migrations.
+- Solved **400+ DSA problems** (LeetCode / GeeksforGeeks) — strong algorithm & complexity analysis skills.  
 
 ---
 
@@ -94,9 +64,6 @@ If you want to collaborate on a project, open an issue or submit a PR with tests
 
 ---
 
-## 📄 Resume
-LaTeX source available — DM or check my pinned repo for the latest PDF.
 
----
 
 Thanks for stopping by — feel free to explore the repos and reach out if you'd like to collaborate! 🚀
