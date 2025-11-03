@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Rajeev Rai
 
 [![GitHub followers](https://img.shields.io/github/followers/Rajeev1707?label=follow&style=social)](https://github.com/Rajeev1707)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Rajeev1707&layout=compact&hide_border=true)](https://github.com/Rajeev1707)
+
 
 Passionate **Software Engineer** focused on building scalable backend systems and polished frontends. I work on **data migration**, **microservices**, and **AI-enabled apps** — primarily using **Java**, **Spring Boot**, and modern JavaScript frameworks. I enjoy improving engineering workflows (CI/CD, observability) and solving algorithmic problems.
 
